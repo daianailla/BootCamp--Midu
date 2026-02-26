@@ -1,0 +1,262 @@
+[
+  {
+    "id": "1",
+    "titulo": "Desarrollador Frontend",
+    "empresa": "Empresa XYZ",
+    "ubicacion": "Buenos Aires",
+    "descripcion": "Buscamos un desarrollador frontend con experiencia en React y JavaScript para unirse a nuestro equipo.",
+    "data": {
+      "location": "remoto",
+      "nivel": "mid",
+      "technology": "react",
+      "category": "frontend"
+    }
+  },
+  {
+    "id": "2",
+    "titulo": "Ingeniero DevOps",
+    "empresa": "Empresa ABC",
+    "ubicacion": "Remoto",
+    "descripcion": "Oportunidad para un ingeniero DevOps con experiencia en CI/CD y cloud computing.",
+    "data": {
+      "location": "remoto",
+      "nivel": "senior",
+      "technology": "nodejs",
+      "category": "devops"
+    }
+  },
+  {
+    "id": "3",
+    "titulo": "Desarrollador Fullstack",
+    "empresa": "Startup 123",
+    "ubicacion": "Barcelona",
+    "descripcion": "Buscamos un desarrollador fullstack con conocimientos en Python y JavaScript.",
+    "data": {
+      "location": "barcelona",
+      "nivel": "junior",
+      "technology": "python",
+      "category": "fullstack"
+    }
+  },
+  {
+    "id": "4",
+    "titulo": "Desarrollador Backend Java",
+    "empresa": "Tech Corp",
+    "ubicacion": "Buenos Aires",
+    "descripcion": "Oportunidad para desarrollador backend con experiencia en Java y Spring Boot.",
+    "data": {
+      "location": "buenosaires",
+      "nivel": "mid",
+      "technology": "java",
+      "category": "backend"
+    }
+  },
+  {
+    "id": "5",
+    "titulo": "Desarrollador React Senior",
+    "empresa": "Digital Solutions",
+    "ubicacion": "Remoto",
+    "descripcion": "Buscamos un desarrollador React senior para liderar proyectos frontend.",
+    "data": {
+      "location": "remoto",
+      "nivel": "senior",
+      "technology": "react",
+      "category": "frontend"
+    }
+  },
+  {
+    "id": "6",
+    "titulo": "Desarrollador Node.js",
+    "empresa": "Web Services",
+    "ubicacion": "Asunción",
+    "descripcion": "Oportunidad para desarrollador Node.js con experiencia en APIs REST.",
+    "data": {
+      "location": "asuncion",
+      "nivel": "mid",
+      "technology": "nodejs",
+      "category": "backend"
+    }
+  },
+  {
+    "id": "7",
+    "titulo": "Desarrollador JavaScript Fullstack",
+    "empresa": "Innovatech",
+    "ubicacion": "Buenos Aires",
+    "descripcion": "Fullstack con fuerte dominio de JavaScript, Node.js y frameworks frontend.",
+    "data": {
+      "location": "buenosaires",
+      "nivel": "mid",
+      "technology": "javascript",
+      "category": "fullstack"
+    }
+  },
+  {
+    "id": "8",
+    "titulo": "Ingeniero de Datos Python",
+    "empresa": "DataWorks",
+    "ubicacion": "Remoto",
+    "descripcion": "Ingeniero de datos con experiencia en Python, ETL y pipelines en la nube.",
+    "data": {
+      "location": "remoto",
+      "nivel": "senior",
+      "technology": "python",
+      "category": "backend"
+    }
+  },
+  {
+    "id": "9",
+    "titulo": "Desarrollador React (Frontend)",
+    "empresa": "UI Labs",
+    "ubicacion": "Barcelona",
+    "descripcion": "Desarrollador frontend con experiencia en React, rendimiento y accesibilidad.",
+    "data": {
+      "location": "barcelona",
+      "nivel": "mid",
+      "technology": "react",
+      "category": "frontend"
+    }
+  },
+  {
+    "id": "10",
+    "titulo": "Backend Java Senior",
+    "empresa": "Enterprise Solutions",
+    "ubicacion": "Buenos Aires",
+    "descripcion": "Senior backend con experiencia en Java, microservicios y Docker/Kubernetes.",
+    "data": {
+      "location": "buenosaires",
+      "nivel": "senior",
+      "technology": "java",
+      "category": "backend"
+    }
+  },
+  {
+    "id": "11",
+    "titulo": "Desarrollador C# .NET",
+    "empresa": "SoftSystems",
+    "ubicacion": "Asunción",
+    "descripcion": "Desarrollador C# con experiencia en .NET Core y APIs empresariales.",
+    "data": {
+      "location": "asuncion",
+      "nivel": "mid",
+      "technology": "csharp",
+      "category": "backend"
+    }
+  },
+  {
+    "id": "12",
+    "titulo": "Ingeniero Embedded C",
+    "empresa": "HardwareLabs",
+    "ubicacion": "Barcelona",
+    "descripcion": "Desarrollador en C para firmware y sistemas embebidos.",
+    "data": {
+      "location": "barcelona",
+      "nivel": "mid",
+      "technology": "c",
+      "category": "backend"
+    }
+  },
+  {
+    "id": "13",
+    "titulo": "Desarrollador C++",
+    "empresa": "HighPerf",
+    "ubicacion": "Remoto",
+    "descripcion": "C++ para aplicaciones de alto rendimiento y multihilo.",
+    "data": {
+      "location": "remoto",
+      "nivel": "senior",
+      "technology": "c++",
+      "category": "backend"
+    }
+  },
+  {
+    "id": "14",
+    "titulo": "Desarrollador Ruby on Rails",
+    "empresa": "Startup Ruby",
+    "ubicacion": "Asunción",
+    "descripcion": "Developer Ruby on Rails para construir MVPs y features rápidas.",
+    "data": {
+      "location": "asuncion",
+      "nivel": "junior",
+      "technology": "ruby",
+      "category": "fullstack"
+    }
+  },
+  {
+    "id": "15",
+    "titulo": "Desarrollador PHP / Laravel",
+    "empresa": "WebCraft",
+    "ubicacion": "Buenos Aires",
+    "descripcion": "PHP con Laravel para desarrollo rápido de aplicaciones web.",
+    "data": {
+      "location": "buenosaires",
+      "nivel": "mid",
+      "technology": "php",
+      "category": "backend"
+    }
+  },
+  {
+    "id": "16",
+    "titulo": "Frontend React Junior",
+    "empresa": "DesignHub",
+    "ubicacion": "Remoto",
+    "descripcion": "Junior React para trabajar en componentes UI y tests.",
+    "data": {
+      "location": "remoto",
+      "nivel": "junior",
+      "technology": "react",
+      "category": "frontend"
+    }
+  },
+  {
+    "id": "17",
+    "titulo": "Fullstack Node.js + React",
+    "empresa": "StackBuilders",
+    "ubicacion": "Barcelona",
+    "descripcion": "Fullstack con Node.js en backend y React en frontend.",
+    "data": {
+      "location": "barcelona",
+      "nivel": "mid",
+      "technology": "nodejs",
+      "category": "fullstack"
+    }
+  },
+  {
+    "id": "18",
+    "titulo": "Desarrollador JavaScript (Frontend)",
+    "empresa": "PixelWorks",
+    "ubicacion": "Asunción",
+    "descripcion": "Frontend JavaScript con foco en performance y experiencia de usuario.",
+    "data": {
+      "location": "asuncion",
+      "nivel": "mid",
+      "technology": "javascript",
+      "category": "frontend"
+    }
+  },
+  {
+    "id": "19",
+    "titulo": "Lead Backend Java",
+    "empresa": "CoreTech",
+    "ubicacion": "Remoto",
+    "descripcion": "Lider técnico backend con amplia experiencia en Java y arquitectura.",
+    "data": {
+      "location": "remoto",
+      "nivel": "lead",
+      "technology": "java",
+      "category": "backend"
+    }
+  },
+  {
+    "id": "20",
+    "titulo": "Desarrollador Fullstack PHP + JavaScript",
+    "empresa": "Agencia Digital",
+    "ubicacion": "Buenos Aires",
+    "descripcion": "Fullstack combinando PHP (Laravel) y JavaScript moderno.",
+    "data": {
+      "location": "buenosaires",
+      "nivel": "mid",
+      "technology": "php",
+      "category": "fullstack"
+    }
+  }
+]

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <!--elemento para metadatos-->
+    <title>DevJobs - Empleos</title>
+    <meta charset="UTF-8" />
+    <meta
+      name="description"
+      content="Listados con empleos y filtros para encontrar el trabajo de tus sueños."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+
+    <!--type="module" sirve para esperar que se cargue todo el html antes de accionar los eventos-->
+    <!-- Primero cargamos los datos dinámicamente -->
+    <!--<script type="module" src="./fetch-data.js"></script>-->
+    <!-- Luego cargamos los eventos y filtros -->
+    <script type="module">
+      import React from "https://esm.sh/react?dev";
+      import ReactDOM from "https://esm.sh/react-dom/client?dev";
+
+      window.React = React;
+      window.ReactDOM = ReactDOM;
+    </script>
+
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <script type="text/babel">
+      //componente de React que lo hace reutilizable, recibe props y devuelve un elemento de React
+      function JobCard({ data, titulo, empresa, ubicacion, descripcion }) {
+        const[isApplied, setIsApplied] = React.useState(false) //estado interno encendido/apagado
+
+        function handleClick() {
+         setIsApplied(!isApplied) //cambia el estado a true cuando se hace click en el botón
+        }
+
+        const text = isApplied ? 'Aplicado' : 'Aplicar'
+        const buttonClass = isApplied ? 'is-applied': ''
+       
+        return (
+          <article className="job-listing-card">
+            <div>
+              <h3>{titulo}</h3>
+              <small>
+                {empresa} | {ubicacion}
+              </small>
+              <p>{descripcion}</p>
+            </div>
+            <button
+              className={`button-apply-job`}
+              onClick={handleClick}
+            >
+              {text}
+            </button>
+          </article>
+        );
+      }
+
+      function App() {
+        //props son las propiedades que le pasamos a un componente, en este caso el nombre
+        return (
+          <div className="jobs-listings">
+
+            <JobCard
+              titulo="Desarrollador Frontend"
+              empresa="Empresa XYZ"
+              ubicacion="Buenos Aires, Argentina"
+              descripcion="Buscamos un desarrollador frontend con experiencia en React y JavaScript para unirse a nuestro equipo."
+              // data={{location:"remoto", nivel: "mid", technology: "react",
+              //  category: "frontend"}}
+            />
+            
+          </div>
+        );
+      }
+
+      const rootEl = document.querySelector('#root');
+      const root = ReactDOM.createRoot(rootEl);
+      root.render(<App />);
+    </script>
+  </head>
+
+  <body>
+    <header>
+      <!--elemento de encabezado-->
+      <h1>
+        <svg
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <polyline points="16 18 22 12 16 6"></polyline>
+          <polyline points="8 6 2 12 8 18"></polyline>
+        </svg>
+        DevJobs
+      </h1>
+
+      <nav>
+        <!--elemento semántico para menúes de navegación-->
+        <!--a href="">Buscar</a-->
+        <a href="">Empleos</a>
+        <!--a href="">Empresas</a>
+            <a href="">Salario</a-->
+      </nav>
+
+      <div>
+        <!--elemento de división-->
+        <!--a href="">Publicar empleo</a-->
+        <!--a href="">Iniciar sesión</a-->
+        <devjobs-avatar
+          service="github"
+          username="daianailla"
+          size="24"
+        ></devjobs-avatar>
+      </div>
+    </header>
+
+    <main>
+      <section class="jobs-search">
+        <h1>React.js, primeros pasos</h1>
+        <div id="root"></div>
+      </section>
+
+      <section>
+        <h2>Empleos disponibles</h2>
+        <div id="root"></div>
+      </section>
+    </main>
+
+    <footer style="padding-bottom: 2000px">
+      <small>&copy; 2025 DevJobs. Todos los derechos reservados</small>
+    </footer>
+  </body>
+</html>
